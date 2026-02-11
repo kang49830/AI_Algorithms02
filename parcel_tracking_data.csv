@@ -1,0 +1,11 @@
+﻿Tracking Number,Sender Name,Receiver Name,Status,Latitude,Longitude,Last Timestamp,Speed_km_h,Remaining_Distance_km
+TRK001,Sender A,Receiver A,กำลังขนส่ง,13.7563,100.5018,10/2/2026 9:30,60,120
+TRK002,Sender B,Receiver B,กำลังขนส่ง,13.7367,100.5231,10/2/2026 9:32,55,95
+TRK003,Sender C,Receiver C,ถึงแล้ว,13.72,100.5,10/2/2026 9:20,0,0
+TRK004,Sender D,Receiver D,กำลังขนส่ง,15.87,100.9925,10/2/2026 9:35,70,210
+TRK005,Sender E,Receiver E,กำลังขนส่ง,14.02,99.532,10/2/2026 9:33,65,180
+TRK006,Sender F,Receiver F,ถึงแล้ว,18.7883,98.9853,10/2/2026 9:10,0,0
+TRK007,Sender G,Receiver G,กำลังขนส่ง,16.4419,102.835,10/2/2026 9:34,58,140
+TRK008,Sender H,Receiver H,กำลังขนส่ง,7.9519,98.3381,10/2/2026 9:36,62,320
+TRK009,Sender I,Receiver I,ถึงแล้ว,12.5684,99.9577,10/2/2026 9:05,0,0
+TRK010,Sender J,Receiver J,กำลังขนส่ง,9.1382,99.3215,10/2/2026 9:37,66,260

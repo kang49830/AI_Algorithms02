@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Algorithms | Supplier Evaluation</title>
+
+<style>
+:root{
+    --bg1:#f1f5f9;
+    --bg2:#e2e8f0;
+    --card:#ffffff;
+    --text:#0f172a;
+    --accent:#2563eb;
+    --muted:#64748b;
+}
+body.dark{
+    --bg1:#020617;
+    --bg2:#020617;
+    --card:#020617;
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+}
+body{
+    margin:0;
+    background:linear-gradient(180deg,var(--bg1),var(--bg2));
+    color:var(--text);
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:var(--card);
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+nav a{
+    color:var(--text);
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:8px;
+    font-weight:500;
+}
+nav a:hover{
+    background:rgba(37,99,235,.1);
+}
+
+/* DARK MODE */
+.toggle{
+    position:fixed;
+    top:16px;
+    right:16px;
+    background:var(--card);
+    color:var(--text);
+    padding:6px 10px;
+    border-radius:999px;
+    cursor:pointer;
+    font-size:13px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    z-index:200;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    margin-top:30px;
+    background:
+      linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+      url("https://images.unsplash.com/photo-1581091870627-3b4f1c7a9f89");
+    background-size:cover;
+    background-position:center;
+    padding:120px 20px;
+    border-radius:22px;
+    color:#fff;
+}
+.hero h1{font-size:2.4rem;}
+.hero p{max-width:850px;line-height:1.9;}
+
+/* CARD */
+.card{
+    background:var(--card);
+    margin:60px 0;
+    padding:45px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.card h2{color:var(--accent);}
+.card p,li{color:var(--muted);line-height:1.9;}
+
+/* SPLIT */
+.split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center;
+}
+.split img{
+    width:100%;
+    border-radius:16px;
+}
+
+/* HIGHLIGHT */
+.highlight{
+    background:rgba(37,99,235,.12);
+    padding:18px;
+    border-left:4px solid var(--accent);
+    border-radius:10px;
+    margin:20px 0;
+}
+
+/* STEP */
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+.step{
+    background:rgba(37,99,235,.08);
+    padding:25px;
+    border-radius:16px;
+}
+.step h3{color:var(--accent);}
+
+/* NEXT */
+.next{
+    text-align:center;
+    margin:80px 0;
+}
+.next a{
+    background:var(--accent);
+    color:#fff;
+    padding:14px 34px;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FADE */
+.fade{opacity:0;transform:translateY(30px);transition:.8s;}
+.fade.show{opacity:1;transform:none;}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:var(--muted);
+}
+
+@media(max-width:900px){
+    .split{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="topic.html">Topic</a>
+<a href="algorithm.html">AI Algorithms</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="case-study.html">Case Study</a>
+<a href="future.html">Future</a>
+<a href="references.html">References</a>
+<a href="maplive.html">Live Map</a>
+</nav>
+
+<div class="toggle" id="toggle">🌙</div>
+
+<div class="container">
+
+<!-- HERO -->
+<section class="hero fade">
+<h1>อัลกอริทึม AI สำหรับการประเมินซัพพลายเออร์</h1>
+<p>
+ระบบนี้เป็น <b>AI เชิงสนับสนุนการตัดสินใจ (Decision Support System)</b>  
+ช่วยวิเคราะห์และจัดอันดับซัพพลายเออร์จากข้อมูลจริง  
+โดยไม่ใช่การตัดสินใจอัตโนมัติ 100%
+</p>
+</section>
+
+<!-- OVERVIEW -->
+<section class="card split fade">
+<div>
+<h2>แนวคิดพื้นฐานของอัลกอริทึม</h2>
+<p>
+อัลกอริทึม AI ถูกออกแบบให้สามารถประมวลผลข้อมูลจากหลายปัจจัยพร้อมกัน  
+เช่น ราคา คุณภาพ การส่งมอบ และความน่าเชื่อถือ  
+เพื่อช่วยให้ผู้บริหารตัดสินใจอย่างเป็นระบบและโปร่งใส
+</p>
+<div class="highlight">
+ระบบนี้ทำหน้าที่ “เสนอทางเลือกที่เหมาะสมที่สุด”  
+โดยผู้ใช้ยังคงเป็นผู้ตัดสินใจขั้นสุดท้าย
+</div>
+</div>
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+</section>
+
+<!-- ALGORITHMS -->
+<section class="card fade">
+<h2>อัลกอริทึมที่ใช้ในการศึกษา</h2>
+<ul>
+<li><b>Weighted Scoring Model</b> – การถ่วงน้ำหนักตามความสำคัญของแต่ละปัจจัย</li>
+<li><b>Machine Learning (เชิงวิเคราะห์)</b> – วิเคราะห์รูปแบบข้อมูลในอดีต</li>
+<li><b>Predictive Analytics</b> – คาดการณ์แนวโน้มผลการทำงานของซัพพลายเออร์</li>
+</ul>
+<p>
+<b>หมายเหตุ:</b> อัลกอริทึมเหล่านี้สามารถพัฒนาได้ด้วยภาษา Python  
+เช่น <i>NumPy, Pandas และ Scikit-learn</i>
+</p>
+</section>
+
+<!-- CONCEPTUAL SCORING -->
+<section class="card fade">
+<h2>ตัวอย่างการคำนวณคะแนน (Conceptual)</h2>
+<p>
+สมมติว่ามีการกำหนดน้ำหนักของปัจจัยดังนี้
+</p>
+<ul>
+<li>ราคา (Cost) = 40%</li>
+<li>คุณภาพ (Quality) = 30%</li>
+<li>การส่งมอบ (Delivery) = 20%</li>
+<li>ความน่าเชื่อถือ (Reliability) = 10%</li>
+</ul>
+<div class="highlight">
+คะแนนรวม = (Cost × 0.4) + (Quality × 0.3) +  
+(Delivery × 0.2) + (Reliability × 0.1)
+</div>
+<p>
+ผลลัพธ์คะแนนนี้จะถูกนำไปแสดงในหน้า  
+<b><a href="dashboard.html">Dashboard</a></b>  
+เพื่อช่วยเปรียบเทียบและจัดอันดับซัพพลายเออร์
+</p>
+</section>
+
+<!-- PROCESS -->
+<section class="card fade">
+<h2>ขั้นตอนการทำงานของระบบ AI</h2>
+<div class="steps">
+<div class="step">
+<h3>1. Input</h3>
+<p>รับข้อมูลซัพพลายเออร์จากฐานข้อมูล</p>
+</div>
+<div class="step">
+<h3>2. Processing</h3>
+<p>วิเคราะห์ข้อมูลด้วยอัลกอริทึม AI</p>
+</div>
+<div class="step">
+<h3>3. Scoring</h3>
+<p>คำนวณคะแนนรวมตามน้ำหนัก</p>
+</div>
+<div class="step">
+<h3>4. Ranking</h3>
+<p>จัดอันดับเพื่อสนับสนุนการตัดสินใจ</p>
+</div>
+</div>
+</section>
+
+<!-- NEXT -->
+<div class="next fade">
+<a href="dashboard.html">ถัดไป: Dashboard & Visualization →</a>
+</div>
+
+</div>
+
+<footer>
+<p>เว็บไซต์เพื่อการศึกษา</p>
+<p>AI for Supplier Evaluation | Logistics & Supply Chain</p>
+</footer>
+
+<script>
+const toggle=document.getElementById("toggle");
+if(localStorage.getItem("theme")==="dark"){
+  document.body.classList.add("dark");
+  toggle.textContent="☀️";
+}
+toggle.onclick=()=>{
+  document.body.classList.toggle("dark");
+  const d=document.body.classList.contains("dark");
+  toggle.textContent=d?"☀️":"🌙";
+  localStorage.setItem("theme",d?"dark":"light");
+};
+
+const obs=new IntersectionObserver(e=>{
+  e.forEach(i=>{if(i.isIntersecting)i.target.classList.add("show")});
+});
+document.querySelectorAll(".fade").forEach(f=>obs.observe(f));
+</script>
+
+</body>
+</html>

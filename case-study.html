@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study | Supplier Evaluation AI</title>
+
+<style>
+:root{
+    --bg1:#f1f5f9;
+    --bg2:#e2e8f0;
+    --card:#ffffff;
+    --text:#0f172a;
+    --accent:#2563eb;
+    --muted:#64748b;
+}
+body.dark{
+    --bg1:#020617;
+    --bg2:#020617;
+    --card:#020617;
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+}
+body{
+    margin:0;
+    background:linear-gradient(180deg,var(--bg1),var(--bg2));
+    color:var(--text);
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:var(--card);
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+nav a{
+    color:var(--text);
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:8px;
+    font-weight:500;
+}
+nav a:hover{
+    background:rgba(37,99,235,.1);
+}
+
+/* DARK MODE */
+.toggle{
+    position:fixed;
+    top:16px;
+    right:16px;
+    background:var(--card);
+    color:var(--text);
+    padding:6px 10px;
+    border-radius:999px;
+    cursor:pointer;
+    font-size:13px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    z-index:200;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    margin-top:30px;
+    padding:110px 30px;
+    border-radius:22px;
+    background:
+      linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+      url("https://images.unsplash.com/photo-1605902711622-cfb43c44367f");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+}
+.hero h1{font-size:2.4rem;}
+.hero p{max-width:850px;line-height:1.9;}
+
+/* CARD */
+.card{
+    background:var(--card);
+    margin:60px 0;
+    padding:45px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.card h2{
+    color:var(--accent);
+    margin-bottom:15px;
+}
+.card p,li{
+    color:var(--muted);
+    line-height:1.9;
+}
+
+/* SPLIT */
+.split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center;
+}
+.split img{
+    width:100%;
+    border-radius:16px;
+    box-shadow:0 12px 30px rgba(0,0,0,.2);
+}
+
+/* RESULT BOX */
+.result{
+    background:rgba(37,99,235,.08);
+    padding:25px;
+    border-radius:16px;
+    margin-top:25px;
+}
+
+/* NEXT */
+.next{
+    text-align:center;
+    margin:80px 0;
+}
+.next a{
+    background:var(--accent);
+    color:#fff;
+    padding:14px 34px;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FADE */
+.fade{opacity:0;transform:translateY(30px);transition:.8s;}
+.fade.show{opacity:1;transform:none;}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:var(--muted);
+}
+
+@media(max-width:900px){
+    .split{grid-template-columns:1fr;}
+    .hero h1{font-size:2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="topic.html">Topic</a>
+<a href="algorithm.html">AI Algorithms</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="case-study.html">Case Study</a>
+<a href="future.html">Future</a>
+<a href="references.html">References</a>
+<a href="maplive.html">Live Map</a>
+</nav>
+
+<div class="toggle" id="toggle">🌙</div>
+
+<div class="container">
+
+<!-- HERO -->
+<section class="hero fade">
+<h1>กรณีศึกษา: การประเมินซัพพลายเออร์ด้วย AI</h1>
+<p>
+ตัวอย่างกรณีศึกษาการนำระบบปัญญาประดิษฐ์ (Artificial Intelligence: AI)  
+มาประยุกต์ใช้ในการประเมินและคัดเลือกซัพพลายเออร์  
+เพื่อสนับสนุนการตัดสินใจในระบบ Logistics & Supply Chain  
+ให้มีความแม่นยำ โปร่งใส และลดความเสี่ยงทางธุรกิจ
+</p>
+</section>
+
+<!-- BACKGROUND -->
+<section class="card split fade">
+<div>
+<h2>ที่มาและปัญหา</h2>
+<p>
+องค์กรตัวอย่างเป็นบริษัทในภาคการผลิตและจัดจำหน่าย  
+ที่มีซัพพลายเออร์จำนวนมากทั้งในและต่างประเทศ  
+
+การประเมินซัพพลายเออร์แบบเดิมอาศัยการพิจารณาจากประสบการณ์  
+และข้อมูลในรูปแบบเอกสาร ทำให้กระบวนการใช้เวลานาน  
+เกิดความไม่สม่ำเสมอในการให้คะแนน และมีความเสี่ยงจากอคติของมนุษย์
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1556155092-490a1ba16284">
+</section>
+
+<!-- DATA -->
+<section class="card fade">
+<h2>ข้อมูลที่ใช้ในการศึกษา</h2>
+<p>
+ข้อมูลที่ใช้ในการประเมินถูกเก็บจากประวัติการทำงานของซัพพลายเออร์  
+ย้อนหลังหลายงวด เพื่อสะท้อนประสิทธิภาพที่แท้จริง
+</p>
+<ul>
+<li>💰 ราคา (Cost)</li>
+<li>📦 คุณภาพสินค้า (Quality)</li>
+<li>🚚 ระยะเวลาการส่งมอบ (Delivery)</li>
+<li>⭐ ความน่าเชื่อถือ (Reliability)</li>
+</ul>
+</section>
+
+<!-- PROCESS -->
+<section class="card split fade">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+<div>
+<h2>กระบวนการวิเคราะห์ด้วย AI</h2>
+<p>
+ระบบ AI จะนำข้อมูลซัพพลายเออร์เข้าสู่กระบวนการวิเคราะห์  
+โดยใช้แนวคิด Weighted Scoring Model  
+ร่วมกับ Machine Learning เพื่อเรียนรู้รูปแบบข้อมูลในอดีต  
+
+จากนั้นระบบจะคำนวณคะแนนรวมและจัดอันดับซัพพลายเออร์  
+โดยอัตโนมัติ ช่วยให้การตัดสินใจเป็นไปอย่างเป็นระบบและตรวจสอบได้
+</p>
+</div>
+</section>
+
+<!-- RESULT -->
+<section class="card fade">
+<h2>ผลลัพธ์ที่ได้</h2>
+<p>
+ผลการทดลองใช้งานระบบ AI แสดงให้เห็นว่า  
+การประเมินซัพพลายเออร์มีความรวดเร็วและแม่นยำมากขึ้น  
+เมื่อเปรียบเทียบกับวิธีการประเมินแบบเดิม
+</p>
+<div class="result">
+<ul>
+<li>🏆 สามารถเลือกซัพพลายเออร์ที่เหมาะสมที่สุดได้อย่างเป็นระบบ</li>
+<li>📉 ลดความเสี่ยงจากการตัดสินใจผิดพลาด</li>
+<li>⏱ ลดระยะเวลาในการประเมินและคัดเลือก</li>
+<li>📊 ผลลัพธ์สามารถตรวจสอบและอธิบายได้อย่างโปร่งใส</li>
+</ul>
+</div>
+
+<p style="margin-top:25px;font-style:italic;">
+แนวคิดนี้สอดคล้องกับงานวิจัยด้าน Supply Chain Management  
+ที่ระบุว่า AI สามารถเพิ่มประสิทธิภาพในการคัดเลือกซัพพลายเออร์  
+และสนับสนุนการตัดสินใจเชิงกลยุทธ์ขององค์กร
+</p>
+</section>
+
+<!-- NEXT -->
+<div class="next fade">
+<a href="future.html">ถัดไป: แนวโน้มและอนาคตของ AI →</a>
+</div>
+
+</div>
+
+<footer>
+<p>เว็บไซต์เพื่อการศึกษา</p>
+<p>AI for Supplier Evaluation | Logistics & Supply Chain</p>
+</footer>
+
+<script>
+const toggle=document.getElementById("toggle");
+if(localStorage.getItem("theme")==="dark"){
+  document.body.classList.add("dark");
+  toggle.textContent="☀️";
+}
+toggle.onclick=()=>{
+  document.body.classList.toggle("dark");
+  const d=document.body.classList.contains("dark");
+  toggle.textContent=d?"☀️":"🌙";
+  localStorage.setItem("theme",d?"dark":"light");
+};
+
+const obs=new IntersectionObserver(e=>{
+  e.forEach(i=>{if(i.isIntersecting)i.target.classList.add("show")});
+});
+document.querySelectorAll(".fade").forEach(f=>obs.observe(f));
+</script>
+
+</body>
+</html>
